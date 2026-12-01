@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Precios — UpPipe</title>
-<meta name="description" content="Tres suscripciones, una sola unidad: la hora. Creative Intelligence para tu equipo interno, Crew Flex y Crew Scale para expandir con creativos senior.">
+<meta name="description" content="Dos productos que se compran por separado: Creative Intelligence para tu equipo interno y Creative Crew, en Flex o Scale, para expandir con creativos senior.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Montserrat:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -557,6 +557,13 @@ footer{background:var(--dark);color:rgba(255,255,255,0.55);padding:72px 0 36px;}
 .pr-paq .pr-sub{font-size:13px;color:var(--mid);margin:0 0 12px;}
 .pr-paq .pr-tabla td:not(:first-child),.pr-paq .pr-tabla th:not(:first-child){text-align:right;white-space:nowrap;}
 .pr-vigencia{margin-top:22px;font-size:13px;color:var(--mid);text-align:center;}
+
+/* Pie de página igual al home */
+.e3-foot{grid-template-columns:1.4fr 1fr 1fr 1fr 1.2fr!important;}
+.e3-city{display:block;color:inherit;opacity:.8;margin-top:10px;font-size:14px;}
+.footer-bottom a{color:inherit;}
+@media (max-width:1024px){.e3-foot{grid-template-columns:1fr 1fr!important;}}
+@media (max-width:767px){.e3-foot{grid-template-columns:1fr!important;}}
 </style>
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDP4CCP21F"></script>
@@ -583,25 +590,36 @@ footer{background:var(--dark);color:rgba(255,255,255,0.55);padding:72px 0 36px;}
       </svg>
     </a>
     <div class="nav-links">
-      <a href="#brandmemory">Creative Intelligence</a>
-      <a href="#crew">Creative Crew</a><a href="/blog">Blog</a>
-      
-      <a href="/work-with-us">Apply as Crew</a>
-      <a href="precios.html">Precios</a>
+      <a href="/#problema">El problema</a>
+      <a href="/#que-es">Qué es UpPipe</a>
+      <a href="/#ci">Creative Intelligence</a>
+      <a href="/#crew">Creative Crew</a>
+      <a href="/#casos">Casos</a>
+      <a href="/precios">Precios</a>
     </div>
     <div class="nav-right">
-      <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener" class="nav-cta">Agenda una llamada</a>
-      <a href="https://app.uppipe.io/" target="_blank" rel="noopener" class="nav-login">Log in</a>
+      <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener" class="nav-cta">Agenda 15 min</a>
+      <a href="https://app.uppipe.io/" target="_blank" rel="noopener" class="nav-login">Ingresar</a>
       <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/#problema">El problema</a>
+      <a href="/#que-es">Qué es UpPipe</a>
+      <a href="/#ci">Creative Intelligence</a>
+      <a href="/#crew">Creative Crew</a>
+      <a href="/#casos">Casos</a>
+      <a href="/precios">Precios</a>
+  <a href="https://app.uppipe.io/" target="_blank" rel="noopener">Ingresar</a>
+  <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener" class="btn btn-primary">Agenda 15 minutos</a>
+</div>
 
 <section class="pr-hero">
   <div class="pr-wrap">
     <div class="kicker">Precios</div>
     <h2 class="sec-title" style="max-width:760px;margin:12px auto 14px;">Todo se mide en horas. <span class="accent">Las internas y las externas.</span></h2>
-    <p class="lead" style="max-width:640px;margin:0 auto;">Tres suscripciones, una sola unidad. La plataforma va en las tres: lo que cambia es quién trabaja la hora.</p>
+    <p class="lead" style="max-width:640px;margin:0 auto;">Dos productos que se compran por separado. La plataforma va en todos los planes: lo que cambia es quién trabaja la hora.</p>
     <div class="pr-moneda" role="group" aria-label="Moneda"><button type="button" data-m="cop" aria-pressed="true">COP</button><button type="button" data-m="usd" aria-pressed="false">USD</button></div>
 
     <div class="pr-planes">
@@ -615,7 +633,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.55);padding:72px 0 36px;}
           <li>Ves tu producción en tiempo real, pieza por pieza.</li>
           <li>Sabes cuándo tu equipo está llegando a su tope, antes de que pase.</li>
           <li>Tus diseñadores entran a la plataforma y trabajan adentro.</li>
-          <li>Pagan silla creativos, PM y administradores. Quienes piden entran gratis.</li>
+          <li>Pagan silla la SuperAdmin, la PM y el equipo creativo. Los solicitantes no tienen cobro y son ilimitados.</li>
           <li>Derivas al Creative Crew lo que no alcance.</li>
         </ul>
         <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener" class="btn btn-primary">Consulta tu tarifa</a>
@@ -634,7 +652,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.55);padding:72px 0 36px;}
           <li>Cancelas cuando quieras, sin compromiso anual.</li>
           <li>Rush (menos de 6 horas): 2× la hora, <span class="mon" data-cop="$288.360" data-usd="US$93,02">$288.360</span> + IVA.</li>
         </ul>
-        <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener" class="btn btn-primary">Agenda una llamada</a>
+        <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener" class="btn btn-primary">Agenda 15 minutos</a>
       </div>
 
       <div class="pr-plan featured">
@@ -651,7 +669,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.55);padding:72px 0 36px;}
           <li>Ahorras hasta 31 % frente a Crew Flex.</li>
           <li>Rush (menos de 6 horas): 1,75× la hora.</li>
         </ul>
-        <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener" class="btn btn-lime">Agenda una llamada</a>
+        <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener" class="btn btn-lime">Agenda 15 minutos</a>
       </div>
     </div>
   </div>
@@ -723,7 +741,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.55);padding:72px 0 36px;}
     <h2>Hablemos<br>15 minutos.</h2>
     <p>Una conversación de 15 minutos: te decimos si UpPipe es el sistema correcto para tu equipo, o no.</p>
     <div class="btns">
-      <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener" class="btn btn-lime">Agenda una llamada</a>
+      <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener" class="btn btn-lime">Agenda 15 minutos</a>
       <a href="#paquetes" class="btn btn-primary ghost">Ver los paquetes</a>
     </div>
     <p style="margin-top:16px;font-size:13px;">15 minutos · Sin compromiso</p>
@@ -732,41 +750,18 @@ footer{background:var(--dark);color:rgba(255,255,255,0.55);padding:72px 0 36px;}
 
 <footer>
   <div class="container">
-    <div class="footer-grid">
+    <div class="footer-grid e3-foot">
       <div class="footer-brand">
         <a href="/" aria-label="UpPipe" style="display:inline-block;margin-bottom:18px;"><svg viewBox="88 298 844 436" fill="none" style="height:46px;width:auto;display:block;"><rect fill="#1A56FF" x="525.84" y="549.52" width="33.58" height="82.76"></rect><rect fill="#1A56FF" x="525.84" y="508.85" width="33.58" height="24.88"></rect><path fill="#1A56FF" d="M242.21,410.48l-.18,76.77c0,17.43,12.71,29.59,30.87,29.59,29.05,0,42.66-24.69,42.66-34.5l.18-71.87h33.41v121.98h-33.41v-21.97c-7.62,11.44-24.87,23.24-50.1,23.24s-56.28-14.16-56.28-46.48v-76.77h32.86Z"></path><path fill="#1A56FF" d="M364.24,409.05h33.41v21.6c10.53-11.98,32.49-23.06,55.37-23.06,35.4,0,63.54,23.42,63.54,50.83,0,31.23-28.14,49.56-63.54,49.56-20.15,0-44.84-11.44-55.37-23.42v48.01h-33.41v-123.53ZM443.4,489.66c24.51,0,39.58-12.53,39.58-30.86,0-20.88-17.43-33.22-40.12-33.22-26.51,0-45.2,18.34-45.2,31.59s17.97,32.5,45.75,32.5Z"></path><path fill="#1A56FF" d="M364.6,548.87h33.41v21.6c10.53-11.98,32.49-23.06,55.37-23.06,35.4,0,63.54,23.42,63.54,50.83,0,31.23-28.14,49.56-63.54,49.56-20.15,0-44.84-11.44-55.37-23.42v48.01h-33.41v-123.53ZM443.75,629.48c24.51,0,39.58-12.53,39.58-30.86,0-20.88-17.43-33.22-40.12-33.22-26.51,0-45.2,18.34-45.2,31.59s17.97,32.5,45.75,32.5Z"></path><path fill="#1A56FF" d="M573.82,548.87h33.4v21.6c10.53-11.98,32.5-23.06,55.38-23.06,35.4,0,63.54,23.42,63.54,50.83,0,31.23-28.14,49.56-63.54,49.56-20.16,0-44.85-11.44-55.38-23.42v48.01h-33.4v-123.53ZM652.97,629.48c24.51,0,39.58-12.53,39.58-30.86,0-20.88-17.43-33.22-40.12-33.22-26.51,0-45.21,18.34-45.21,31.59s17.97,32.5,45.75,32.5Z"></path><path fill="#1A56FF" d="M734.13,602.43c0-31.95,32.13-52.47,69.72-52.47,34.49,0,66.63,16.89,66.81,52.83,0,2.9-.36,5.99-1.09,8.71-10.17,0-87.87.36-99.49.36.55,13.98,13.61,25.6,32.49,25.6,13.07,0,25.78-4.72,34.13-13.8l26.15,4.36c-9.08,16.16-32.32,26.5-59.91,26.5-37.58,0-68.81-20.33-68.81-52.1ZM769.53,598.8l65.72-.18c0-17.97-13.43-30.5-32.68-30.5-21.24,0-33.22,15.61-33.04,30.68Z"></path></svg></a>
-        <p>UpPipe — CreativeOps Infrastructure para equipos de marketing en crecimiento. La mejor red de Senior <em>Creatives-In-The-Loop</em> de LATAM, briefing con IA y visibilidad operativa total — en una sola suscripción.</p>
-        <div class="contact">hello@uppipe.io · Bogotá, Colombia · US Eastern TZ</div>
+        <p>Ninguna buena idea debería quedarse esperando.</p>
       </div>
-      <div class="footer-col">
-        <h4>Plataforma</h4>
-        <a href="#motores">Cómo funciona</a>
-        <a href="precios.html">Precios</a>
-        <a href="/talent">Portafolio y Equipo</a>
-        <a href="/intelligence">Calcula tu demanda</a>
-        <a href="https://app.uppipe.io/" target="_blank" rel="noopener">Iniciar sesión</a>
-      </div>
-      <div class="footer-col">
-        <h4>Para equipos</h4>
-        <a href="/for-cmos">Para CMOs</a>
-        <a href="/talent">Creative Team</a>
-        <a href="/work-with-us">Apply as Crew</a>
-        <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener">Agenda una llamada</a>
-      </div>
-      <div class="footer-col">
-        <h4>Empresa</h4>
-        <a href="https://meetings.hubspot.com/uppipe/uppipe-intro-call" target="_blank" rel="noopener">Contáctanos</a>
-        
-        <a href="/talent">Talent</a>
-        <a href="/work-with-us">Trabaja con nosotros</a>
-        <a href="https://www.brandnew.com.co" target="_blank" rel="noopener">Brandnew Studio</a>
-        <a href="https://www.linkedin.com/company/uppipe" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="/terminos">Términos y Condiciones</a>
-        <a href="/privacidad">Política de Privacidad</a>
-      </div>
+      <div class="footer-col"><h4>UpPipe</h4><a href="/#problema">El problema</a><a href="/#que-es">Qué es UpPipe</a><a href="/#casos">Casos</a><a href="/precios">Precios</a></div>
+      <div class="footer-col"><h4>Producto</h4><a href="/#ci">Creative Intelligence</a><a href="/#crew">Creative Crew</a><a href="/intelligence">Calcula tu demanda</a><a href="https://app.uppipe.io/" target="_blank" rel="noopener">Ingresar</a></div>
+      <div class="footer-col"><h4>Contacto</h4><a href="mailto:growth@uppipe.io">growth@uppipe.io</a><a href="https://www.linkedin.com/company/uppipe" target="_blank" rel="noopener">LinkedIn</a><span class="e3-city">Bogotá, Colombia</span></div>
+      <div class="footer-col"><h4>¿Eres creativo?</h4><a href="https://crew.uppipe.co/">Conoce el Creative Crew en crew.uppipe.co</a></div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 UpPipe · Una división de Brandnew Studio S.A.S. · Todos los derechos reservados.</p>
+      <p>© 2026 UpPipe · Una división de Brandnew Studio S.A.S. · Todos los derechos reservados. · <a href="/terminos">Términos</a> · <a href="/privacidad">Política de tratamiento de datos personales (Ley 1581 de 2012)</a></p>
     </div>
   </div>
 </footer>
@@ -785,6 +780,15 @@ footer{background:var(--dark);color:rgba(255,255,255,0.55);padding:72px 0 36px;}
   if(q==='usd'||q==='cop') m=q;
   document.querySelectorAll('.pr-moneda button').forEach(function(b){ b.addEventListener('click', function(){ set(b.dataset.m); }); });
   set(m);
+})();
+</script>
+<script>
+(function(){
+  var hb=document.getElementById('hamburger'), mm=document.getElementById('mobileMenu');
+  if(hb&&mm){
+    hb.addEventListener('click',function(){hb.classList.toggle('open');mm.classList.toggle('open');});
+    mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){hb.classList.remove('open');mm.classList.remove('open');});});
+  }
 })();
 </script>
 </body>
