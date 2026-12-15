@@ -452,21 +452,21 @@ nav .nav-links a:not(.btn),.mobile-menu a:not(.btn){color:#fff;}
           <input type="url" class="form-input" id="f_portfolio" placeholder="https://behance.net/tutrabajo o tu website" required/>
         </div>
         <div class="form-row">
-          <div class="form-group">
-            <label class="form-label" for="f_especialidad">Especialidad principal *</label>
-            <select class="form-select" id="f_especialidad" required>
-              <option value="" disabled selected>Selecciona tu especialidad</option>
-              <option value="Estrategia & Concepto">Estrategia & Concepto — big idea, key visuals, dirección de arte, copy</option>
-              <option value="Marca">Marca — identidad visual, logo, manuales, tipografía</option>
-              <option value="Gráfica & Layout">Gráfica & Layout — editorial, presentaciones, infografías, ilustración</option>
-              <option value="Imagen & Audiovisual">Imagen & Audiovisual — foto, retoque, motion, video, 3D</option>
-              <option value="Imagen & Audiovisual" data-sub="Cubrimiento fotográfico">Cubrimiento fotográfico — eventos, producto, retrato</option>
-              <option value="Imagen & Audiovisual" data-sub="Cubrimiento de video">Cubrimiento de video — eventos, testimonios, backstage</option>
-              <option value="Imagen & Audiovisual" data-sub="Grabaciones">Grabaciones — rodaje, cámara, sonido en set</option>
-              <option value="Digital & Contenido">Digital & Contenido — social media, UGC, pauta, UI/UX, web</option>
-              <option value="Producción & Físico">Producción & Físico — packaging, POP, gran formato, stands</option>
-              <option value="Adaptación & Cierre">Adaptación & Cierre — resize, versionado, artes finales</option>
-            </select>
+          <div class="form-group" style="grid-column:1/-1;">
+            <label class="form-label" id="l_especialidad">Especialidades *</label>
+            <div role="group" aria-labelledby="l_especialidad" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px 24px;margin-top:4px;">
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Estrategia & Concepto" style="margin-top:3px;flex-shrink:0;"/> Estrategia & Concepto — big idea, key visuals, dirección de arte, copy</label>
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Marca" style="margin-top:3px;flex-shrink:0;"/> Marca — identidad visual, logo, manuales, tipografía</label>
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Gráfica & Layout" style="margin-top:3px;flex-shrink:0;"/> Gráfica & Layout — editorial, presentaciones, infografías, ilustración</label>
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Imagen & Audiovisual" style="margin-top:3px;flex-shrink:0;"/> Imagen & Audiovisual — foto, retoque, motion, video, 3D</label>
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Imagen & Audiovisual" data-sub="Cubrimiento fotográfico" style="margin-top:3px;flex-shrink:0;"/> Cubrimiento fotográfico — eventos, producto, retrato</label>
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Imagen & Audiovisual" data-sub="Cubrimiento de video" style="margin-top:3px;flex-shrink:0;"/> Cubrimiento de video — eventos, testimonios, backstage</label>
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Imagen & Audiovisual" data-sub="Grabaciones" style="margin-top:3px;flex-shrink:0;"/> Grabaciones — rodaje, cámara, sonido en set</label>
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Digital & Contenido" style="margin-top:3px;flex-shrink:0;"/> Digital & Contenido — social media, UGC, pauta, UI/UX, web</label>
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Producción & Físico" style="margin-top:3px;flex-shrink:0;"/> Producción & Físico — packaging, POP, gran formato, stands</label>
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Adaptación & Cierre" style="margin-top:3px;flex-shrink:0;"/> Adaptación & Cierre — resize, versionado, artes finales</label>
+            </div>
+            <p class="form-note" style="text-align:left;margin-top:8px;">Puedes marcar varias.</p>
           </div>
           <div class="form-group">
             <label class="form-label" for="f_anos">Años de experiencia *</label>
@@ -601,13 +601,19 @@ nav .nav-links a:not(.btn),.mobile-menu a:not(.btn){color:#fff;}
 var HS_PORTAL_ID = '50708869';
 var HS_FORM_ID = '6765fdf0-b485-4e80-8b27-3eb8c1ec6086'; // "Creative Crew UpPipe Reclutamiento Directo"
 function val(id){ var el=document.getElementById(id); return el ? el.value.trim() : ''; }
-function sub(id){ var el=document.getElementById(id); var o=el && el.options[el.selectedIndex]; return (o && o.dataset.sub) ? '['+o.dataset.sub+'] ' : ''; }
 function txt(id){ var el=document.getElementById(id); return (el && el.selectedIndex>0) ? el.options[el.selectedIndex].text : ''; }
 async function submitForm(e) {
   e.preventDefault();
   var btn=document.getElementById('citlSubmit'), err=document.getElementById('citlError');
   var jornadas=[].slice.call(document.querySelectorAll('input[name="jornada"]:checked'));
   if(!jornadas.length){ alert('Marca al menos una jornada en la que trabajarías con UpPipe.'); return; }
+  var esps=[].slice.call(document.querySelectorAll('input[name="especialidad"]:checked'));
+  if(!esps.length){ alert('Marca al menos una especialidad.'); return; }
+  // HubSpot recibe las especialidades separadas por punto y coma, sin repetir.
+  var espValues=esps.map(function(c){return c.value;}).filter(function(v,i,a){return a.indexOf(v)===i;});
+  // Cubrimiento y grabaciones caen en Imagen & Audiovisual; el detalle va al inicio de «En qué es mejor».
+  var subs=esps.filter(function(c){return c.dataset.sub;}).map(function(c){return c.dataset.sub;});
+  var subTxt=subs.length ? '['+subs.join(', ')+'] ' : '';
   err.style.display='none';
   btn.disabled=true; btn.textContent='Enviando…';
   // Mismo formato que la página anterior: la tarea automática reparte estas líneas
@@ -618,7 +624,7 @@ async function submitForm(e) {
     'Jornada: '+jornadas.map(function(c){return c.parentNode.textContent.trim();}).join(', ')+' ('+jornadas.map(function(c){return c.value;}).join(';')+')',
     'Herramientas de IA: '+val('f_ia'),
     'Interés en CITL Academy: '+(document.getElementById('academy_interest').checked?'sí (true)':'no (false)'),
-    'En qué es mejor: '+sub('f_especialidad')+val('f_mejor')].join('\n');
+    'En qué es mejor: '+subTxt+val('f_mejor')].join('\n');
   var fields=[
     {name:'firstname', value:val('f_firstname')},
     {name:'lastname', value:val('f_lastname')},
@@ -626,7 +632,7 @@ async function submitForm(e) {
     {name:'phone', value:val('f_phone')},
     {name:'hs_linkedin_url', value:val('f_linkedin')},
     {name:'portafolio_del_creativo', value:val('f_portfolio')},
-    {name:'especialidad_a_la_que_aplica', value:val('f_especialidad')},
+    {name:'especialidad_a_la_que_aplica', value:espValues.join(';')},
     {name:'horas_semanales_disponibles', value:val('f_horas')},
     {name:'contact_source', value:'website__form'},
     {name:'rasgos_de_personalidad', value:extra}
