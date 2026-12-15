@@ -460,6 +460,9 @@ nav .nav-links a:not(.btn),.mobile-menu a:not(.btn){color:#fff;}
               <option value="Marca">Marca — identidad visual, logo, manuales, tipografía</option>
               <option value="Gráfica & Layout">Gráfica & Layout — editorial, presentaciones, infografías, ilustración</option>
               <option value="Imagen & Audiovisual">Imagen & Audiovisual — foto, retoque, motion, video, 3D</option>
+              <option value="Imagen & Audiovisual" data-sub="Cubrimiento fotográfico">Cubrimiento fotográfico — eventos, producto, retrato</option>
+              <option value="Imagen & Audiovisual" data-sub="Cubrimiento de video">Cubrimiento de video — eventos, testimonios, backstage</option>
+              <option value="Imagen & Audiovisual" data-sub="Grabaciones">Grabaciones — rodaje, cámara, sonido en set</option>
               <option value="Digital & Contenido">Digital & Contenido — social media, UGC, pauta, UI/UX, web</option>
               <option value="Producción & Físico">Producción & Físico — packaging, POP, gran formato, stands</option>
               <option value="Adaptación & Cierre">Adaptación & Cierre — resize, versionado, artes finales</option>
@@ -598,6 +601,7 @@ nav .nav-links a:not(.btn),.mobile-menu a:not(.btn){color:#fff;}
 var HS_PORTAL_ID = '50708869';
 var HS_FORM_ID = '6765fdf0-b485-4e80-8b27-3eb8c1ec6086'; // "Creative Crew UpPipe Reclutamiento Directo"
 function val(id){ var el=document.getElementById(id); return el ? el.value.trim() : ''; }
+function sub(id){ var el=document.getElementById(id); var o=el && el.options[el.selectedIndex]; return (o && o.dataset.sub) ? '['+o.dataset.sub+'] ' : ''; }
 function txt(id){ var el=document.getElementById(id); return (el && el.selectedIndex>0) ? el.options[el.selectedIndex].text : ''; }
 async function submitForm(e) {
   e.preventDefault();
@@ -614,7 +618,7 @@ async function submitForm(e) {
     'Jornada: '+jornadas.map(function(c){return c.parentNode.textContent.trim();}).join(', ')+' ('+jornadas.map(function(c){return c.value;}).join(';')+')',
     'Herramientas de IA: '+val('f_ia'),
     'Interés en CITL Academy: '+(document.getElementById('academy_interest').checked?'sí (true)':'no (false)'),
-    'En qué es mejor: '+val('f_mejor')].join('\n');
+    'En qué es mejor: '+sub('f_especialidad')+val('f_mejor')].join('\n');
   var fields=[
     {name:'firstname', value:val('f_firstname')},
     {name:'lastname', value:val('f_lastname')},
