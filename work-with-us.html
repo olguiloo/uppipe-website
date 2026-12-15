@@ -372,9 +372,8 @@ function setLang(lang){
               <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Imagen & Audiovisual" style="margin-top:3px;flex-shrink:0;"/> Imagen & Audiovisual — foto, retoque, motion, video, 3D</label>
               <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Digital & Contenido" style="margin-top:3px;flex-shrink:0;"/> Digital & Contenido — social media, UGC, pauta, UI/UX, web</label>
               <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Producción & Físico" style="margin-top:3px;flex-shrink:0;"/> Producción & Físico — packaging, POP, gran formato, stands</label>
-              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Imagen & Audiovisual" data-sub="Cubrimiento fotográfico" style="margin-top:3px;flex-shrink:0;"/> Cubrimiento fotográfico — eventos, producto, retrato</label>
-              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Imagen & Audiovisual" data-sub="Cubrimiento de video" style="margin-top:3px;flex-shrink:0;"/> Cubrimiento de video — eventos, testimonios, backstage</label>
-              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Imagen & Audiovisual" data-sub="Grabaciones" style="margin-top:3px;flex-shrink:0;"/> Grabaciones — rodaje, cámara, sonido en set</label>
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Imagen & Audiovisual" data-sub="Fotografía" style="margin-top:3px;flex-shrink:0;"/> Fotografía — foto estudio en set o cubrimientos en sitio: eventos, producto, retrato</label>
+              <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Imagen & Audiovisual" data-sub="Video y grabación" style="margin-top:3px;flex-shrink:0;"/> Video y grabación — camarógrafo en set o cubrimientos en sitio: eventos, testimonios, backstage</label>
               <label style="display:flex;align-items:flex-start;gap:8px;font-size:14px;cursor:pointer;line-height:1.4;"><input type="checkbox" name="especialidad" value="Adaptación & Cierre" style="margin-top:3px;flex-shrink:0;"/> Adaptación & Cierre — resize, versionado, artes finales</label>
             </div>
             <p class="form-note" style="text-align:left;margin-top:8px;">Puedes marcar varias.</p>
@@ -488,7 +487,7 @@ async function submitForm(e) {
   if(!esps.length){ alert('Marca al menos una especialidad.'); return; }
   // HubSpot recibe las especialidades separadas por punto y coma, sin repetir.
   var espValues=esps.map(function(c){return c.value;}).filter(function(v,i,a){return a.indexOf(v)===i;});
-  // Cubrimiento y grabaciones caen en Imagen & Audiovisual; el detalle va al inicio de «En qué es mejor».
+  // Fotografía y Video y grabación caen en Imagen & Audiovisual; el detalle va al inicio de «En qué es mejor».
   var subs=esps.filter(function(c){return c.dataset.sub;}).map(function(c){return c.dataset.sub;});
   var subTxt=subs.length ? '['+subs.join(', ')+'] ' : '';
   err.style.display='none';
